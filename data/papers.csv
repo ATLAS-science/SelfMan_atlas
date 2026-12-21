@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,programme
+2,2006,paper,Implementation and Evaluation of a Middleware for Self-Organizing Decentralized Web Services,Constantin Adam; Rolf Stadler,,selfman2006.txt
+2,2006,paper,Self-Adaptive Systems: A Middleware Managed Approach,Eli Gjørven; Frank Eliassen; Ketil Lund; Viktor S. Wold Eide; Richard Staehli,,selfman2006.txt
+2,2006,paper,Gossip-Based Clock Synchronization for Large Decentralized Systems,Konrad Iwanicki; Maarten van Steen; Spyros Voulgaris,,selfman2006.txt
+2,2006,paper,Proximity-Aware Superpeer Overlay Topologies,Gian Paolo Jesi; Alberto Montresor; Özalp Babaoglu,,selfman2006.txt
+2,2006,paper,Self-Maintaining Overlay Data Structures for Pervasive Autonomic Services,Marco Mamei; Franco Zambonelli,,selfman2006.txt
+2,2006,paper,Using Aggregation for Adaptive Super-Peer Discovery on the Gradient Topology,Jan Sacha; Jim Dowling; Raymond Cunningham; René Meier,,selfman2006.txt
+2,2006,paper,Self-Adaptive Applications Using ADL Contracts,Leonardo Cardoso; Alexandre Sztajnberg; Orlando Loques,,selfman2006.txt
+2,2006,paper,Dynamic Generation of Context Rules,Waltenegus Dargie,,selfman2006.txt
+2,2006,paper,Spirits: Using Virtualization and Pervasiveness to Manage Mobile Robot Software Systems,Himanshu Raj; Balasubramanian Seshasayee; Keith J. O'Hara; Ripal Nathuji; Karsten Schwan; Tucker R. Balch,,selfman2006.txt
+2,2006,paper,Mobile Service Clouds: A Self-Managing Infrastructure for Autonomic Mobile Computing Services,Farshad A. Samimi; Philip K. McKinley; Seyed Masoud Sadjadi,,selfman2006.txt
+2,2006,paper,Capacity Efficient Shared Protection and Fast Restoration Scheme in Self-Configured Optical Networks,Jacek Rak,,selfman2006.txt
+2,2006,paper,Increasing Lifetime of Wireless Sensor Networks with Energy-Aware Role-Changing,Frank Reichenbach; Andreas Bobek; Philipp Hagen; Dirk Timmermann,,selfman2006.txt
+2,2006,paper,Self-Organisation of Resources in PROSA P2P Network,Vincenza Carchiolo; Michele Malgeri; Giuseppe Mangioni; Vincenzo Nicosia,,selfman2006.txt
+2,2006,paper,Plug-and-Play Address Management in Ambient Networks,Zoltán Lajos Kis; Csaba Simon; László Harri Németh,,selfman2006.txt
+2,2006,paper,k-Variable Movement-Assisted Sensor Deployment Based on Virtual Rhomb Grid in Wireless Sensor Networks,Xueqing Wang; Yongtian Yang,,selfman2006.txt
+2,2006,paper,Toward Self-Managed Networks?,Jean-Philippe Martin-Flatin,,selfman2006.txt

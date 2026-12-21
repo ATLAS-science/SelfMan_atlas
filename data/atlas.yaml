@@ -1,0 +1,21 @@
+# Settings of the SelfMan atlas. Read by tools/build_atlas.py.
+id: selfman
+short: "SelfMan"
+name: "IEEE International Workshop on Self-Managed Networks, Systems and Services"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/SelfMan_atlas
+site: https://zebozebo702.github.io/SelfMan_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at SelfMan, the IEEE International Workshop on Self-Managed Networks, Systems and Services:
+  a workshop on networks and services that manage themselves. It met in 2005 with the network management symposium IM in Nice and in 2006 with ICAC in Dublin.
+  It met with bigger conferences, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2005 (dblp does not have them), the sessions and session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.
