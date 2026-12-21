@@ -1,0 +1,16 @@
+# All SelfMan workshops. Each was held together with a bigger conference (host): icac = ACSOS (ICAC) (IEEE International Conference on Autonomic Computing and Self-Organizing Systems (International Conference on Autonomic Computing until 2019)), im = IM (IFIP/IEEE International Symposium on Integrated Network Management).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (none = held on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2005, dates: "May 19, 2005", place: "Nice, France", web: "", program: "", checked: false, host: im}   # 1st SelfMan
+- {n: 2, year: 2006, dates: "June 16, 2006", place: "Dublin, Ireland", web: "https://doi.org/10.1007/11767886", program: "selfman2006.txt", checked: true, host: icac}   # 2nd SelfMan

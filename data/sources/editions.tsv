@@ -1,0 +1,4 @@
+# One row per edition of SelfMan. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2005	1	im	May 19, 2005	Nice, France	
+2	2006	2	icac	June 16, 2006	Dublin, Ireland	https://doi.org/10.1007/11767886
