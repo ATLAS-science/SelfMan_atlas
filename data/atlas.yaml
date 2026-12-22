@@ -3,8 +3,8 @@ id: selfman
 short: "SelfMan"
 name: "IEEE International Workshop on Self-Managed Networks, Systems and Services"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SelfMan_atlas
-site: https://zebozebo702.github.io/SelfMan_atlas/
+repo: https://github.com/ATLAS-science/SelfMan_atlas
+site: https://atlas-science.github.io/SelfMan_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at SelfMan, the IEEE International Workshop on Self-Managed Networks, Systems and Services:
   a workshop on networks and services that manage themselves. It met in 2005 with the network management symposium IM in Nice and in 2006 with ICAC in Dublin.

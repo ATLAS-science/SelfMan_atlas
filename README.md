@@ -1,6 +1,6 @@
 # SelfMan Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/SelfMan_atlas/**
+**Open the atlas: https://atlas-science.github.io/SelfMan_atlas/**
 
 A map of the people of **SelfMan, the IEEE International Workshop on Self-Managed Networks, Systems and Services**: a workshop on networks and services that manage themselves.
 
